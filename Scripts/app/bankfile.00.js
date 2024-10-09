@@ -1,0 +1,23 @@
+// BankFile screen behaviour.
+(function ($) {
+    'use strict';
+
+    var bankfileModule = {
+        init: function (options) {
+            this.options = $.extend({ pageSize: 25, autoRefresh: false }, options || {});
+            this.bind();
+        },
+        bind: function () {
+            var self = this;
+            $('#BankFileGrid').on('click', 'tr', function () {
+                self.select($(this).data('id'));
+            });
+        },
+        select: function (id) {
+            if (!id) { return; }
+            $.getJSON('/Handlers/Export.ashx?id=' + encodeURIComponent(id));
+        }
+    };
+
+    window.BankFileModule19 = bankfileModule;
+}(jQuery));

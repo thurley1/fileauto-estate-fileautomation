@@ -1,0 +1,21 @@
+<%@ Master Language="C#" CodeBehind="Site.master.cs" Inherits="Harborline.Portal.Site" %>
+
+<!DOCTYPE html>
+<html>
+<head runat="server">
+  <title>Harborline File Automation</title>
+  <link href="~/Content/site.css" rel="stylesheet" />
+  <script src="~/Scripts/jquery-1.9.1.min.js"></script>
+</head>
+<body>
+  <form id="form1" runat="server">
+    <asp:ScriptManager ID="Scripts" runat="server" />
+    <div class="banner">
+      <asp:Label ID="UserName" runat="server" />
+      <asp:LinkButton ID="SignOut" runat="server" OnClick="SignOut_Click" Text="Sign out" />
+    </div>
+    <asp:ContentPlaceHolder ID="Body" runat="server" />
+    <asp:Literal ID="FooterText" runat="server" />
+  </form>
+</body>
+</html>

@@ -1,0 +1,11 @@
+<%@ Master Language="C#" CodeBehind="Admin.master.cs" Inherits="Harborline.Portal.Admin" %>
+
+<!DOCTYPE html>
+<html>
+<head runat="server"><title>Administration</title></head>
+<body>
+  <form id="adminForm" runat="server">
+    <asp:ContentPlaceHolder ID="Body" runat="server" />
+  </form>
+</body>
+</html>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<siteMap xmlns="http://schemas.microsoft.com/AspNet/SiteMap-File-1.0">
+  <siteMapNode url="~/Default.aspx" title="Home">
+    <siteMapNode url="~/RemittanceReview.aspx" title="Remittance Review" />
+    <siteMapNode url="~/EscrowReview.aspx" title="Escrow Review" />
+    <siteMapNode url="~/BoardingReview.aspx" title="Boarding Review" />
+    <siteMapNode url="~/InvestorReview.aspx" title="Investor Review" />
+    <siteMapNode url="~/ValuationReview.aspx" title="Valuation Review" />
+    <siteMapNode url="~/TaxBillReview.aspx" title="Tax Bill Review" />
+    <siteMapNode url="~/InsuranceReview.aspx" title="Insurance Review" />
+    <siteMapNode url="~/PayoffReview.aspx" title="Payoff Review" />
+    <siteMapNode url="~/TrailingDocReview.aspx" title="Trailing Doc Review" />
+    <siteMapNode url="~/WatchlistReview.aspx" title="Watchlist Review" />
+    <siteMapNode url="~/CovenantReview.aspx" title="Covenant Review" />
+    <siteMapNode url="~/DrawReview.aspx" title="Draw Review" />
+  </siteMapNode>
+</siteMap>
