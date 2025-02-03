@@ -21,3 +21,4 @@
 
     window.WatchlistModule118 = watchlistModule;
 }(jQuery));
+// rev 21
