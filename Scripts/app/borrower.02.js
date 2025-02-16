@@ -21,4 +21,4 @@
 
     window.BorrowerModule74 = borrowerModule;
 }(jQuery));
-// rev 17
+// rev 23
