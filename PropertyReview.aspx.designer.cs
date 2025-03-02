@@ -15,3 +15,4 @@ namespace Harborline.Portal
         protected global::System.Web.UI.WebControls.Label Status;
     }
 }
+// rev 25
